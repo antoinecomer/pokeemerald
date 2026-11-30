@@ -497,7 +497,7 @@ MauvilleCity_Text_UncleHesTooPeppy:
 
 MauvilleCity_Text_WallyWantToChallengeGym:
 	.string "Wally: YEET OLLEMOALE!\p"
-	.string "'k Goa ke twôn'n oedaje ne Hiem Leidr\n"
+	.string "'k Goa ke twôn'n oedaje ne 'Hiem' Leidr\n"
 	.string "goe ip ze mulle moe geevn.\p"
 	.string "Check et ut! En peace ollemolle!\n"
 	.string "En fuck al de hoaters!$"
@@ -616,14 +616,14 @@ MauvilleCity_Text_ScottYouDidntHoldBack:
 
 MauvilleCity_Text_WattsonNeedFavorTakeKey:
 	.string "Wattson: Oh, {PLAYER}{KUN}!\n"
-	.string "Gie èt poer! E meteurke!\l"
+	.string "Gie èt poer! E moteurke!\l"
 	.string "'k Zie da geirn, wahahahaha!\p"
-	.string "Hwoêd! 'k Èn beslootn!\n"
+	.string "Hwoêd! 'k Èt beslootn!\n"
 	.string "{PLAYER}{KUN}! Kundje gie ntwadde\n"
 	.string "vo mie doene?\p"
 	.string "Lang heleeden...lang, lang heleden,\n"
 	.string "in e halaxie ver vandoan...\l"
-	.string "Mo serieus efkes.\p"
+	.string "Wahahaha! Mo serieus efkes.\p"
 	.string "Knokke zat me e hrwrôt probljim.\p"
 	.string "Marhinoaln en dikke nekkn.\p"
 	.string "Kiekt na Knokke Off, ze lachn oes ut!\p" 
@@ -633,80 +633,87 @@ MauvilleCity_Text_WattsonNeedFavorTakeKey:
 	.string "Ze ollemoale dumpn, in MJINDE!\p"
 	.string "'t Es ton e accidentje gebeurd, en eh,\n"
 	.string "jah. Hmm!\p"
-	.string "Lang ver'oal kort kundje gie dien ultra-\n"
-	.string "fragielen stroomgenerator gon utzettn?$"
+	.string "Lang ver'oal kort,\n"
+	.string "kundje gie dien ultrafragielen\l"
+	.string "stroomgenerator gon utzettn?$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:
-	.string "Wattson: Don't you worry about it.\n"
-	.string "It won't be a challenge to you.\p"
-	.string "The entrance to New Mauville is just\n"
-	.string "a short Surf away from Route 110.\p"
-	.string "That's it, then, you have my trust!\n"
+	.string "Wattson: Ge moe nie treur nie.\n"
+	.string "'t Es eihelik stifhemaklik.\p"
+	.string "Om na Mjinde te goan moej ier\n"
+	.string "'t padje na benjidn volgn en surfn.\p"
+	.string "Gie kunt da!\n"
 	.string "Wahahahaha!$"
 
 MauvilleCity_Text_WattsonThanksTakeTM:
 	.string "Wattson: Wahahahaha!\p"
-	.string "I knew it, {PLAYER}{KUN}! I knew I'd made\n"
-	.string "the right choice asking you!\p"
-	.string "This is my thanks--a TM containing\n"
+	.string "'k Wist et, {PLAYER}{KUN}! Gie ziej gie\n"
+	.string "nogal e pateeken é!\p"
+	.string "Als bedankingsje, ierrrrrrsé!\n"
 	.string "Thunderbolt!\p"
-	.string "Go on, you've earned it!$"
+	.string "Vang!!$"
 
 MauvilleCity_Text_WattsonYoungTakeCharge:
 	.string "Wattson: Wahahahaha!\p"
-	.string "It pleases me to no end to see\n"
-	.string "the young step up and take charge!$"
+	.string "Jong en nimt initiatief!\n"
+	.string "Da ziekik geirn whé!$"
 
 MauvilleCity_Text_NurseHurtMonBackToHealth:
-	.string "You know, it's cool to have Pokémon\n"
-	.string "battles and stuff…\p"
-	.string "But if your Pokémon gets hurt,\n"
-	.string "you have to nurse it back to health.$"
+	.string "De meschn, allez, die Temmers,\n"
+	.string "ze loatn under mons battrn vo geld…\p"
+	.string "Ma ze roakn ton gewond, é.\n"
+	.string "Aje zie gauwe noar een center bringt,\l"
+	.string "zieje een dik stukske krapul.$"
 
 MauvilleCity_Text_AllSortsOfPeopleComeThrough:
-	.string "The roads of this town stretch north\n"
-	.string "and south, and east and west.\p"
-	.string "Because of that, we get all sorts of\n"
-	.string "people coming through.$"
+	.string "Ze klappn nu van dien tunnel\n"
+	.string "ier bitje verdr open te doen, mo...\p"
+	.string "Welk volk ga da me zich meebringn?\n"
+	.string "Die margis van Kortrik zeker!\l"
+	.string "En die doen ollemoal DRUGS! DRUUUGS!!$"
 
 MauvilleCity_Text_RydelVeryGenerous:
-	.string "Have you been to Rydel's Cycles yet?\p"
-	.string "Rydel, the owner, is a very generous\n"
-	.string "man.$"
+	.string "Eje nog ginne vélo?\p"
+	.string "Ge kun ier jin kwôpn. Mo past ip.\n"
+	.string "'t Zin recessieprijzn, da wel.$"
 
 MauvilleCity_Text_PokemonCanJumpYouOnBike:
-	.string "Even if you're riding a Bike,\n"
-	.string "wild Pokémon could jump you.$"
+	.string "Zelf aje me de vélo goa,\n"
+	.string "kunn' Pokémons jen aanvalln.\l"
+	.string "'t Es damée dakkik juste in minne zetel\l"
+	.string "bluf zittn.\p"
+	.string "Mo 'k n'eb 'k ik wok gin avontuur..\n"
+	.string "En 'k zeg olle doagn etzelfste.$"
 
 MauvilleCity_Text_CitySign:
-	.string "Mauville City\n"
-	.string "“The bright and shiny city of fun!”$"
+	.string "Knokke\n"
+	.string "“Mmmmm...Sint-Jacobsschelpn!”$"
 
 MauvilleCity_Text_GymSign:
-	.string "Mauville City Pokémon Gym\n"
-	.string "Leader: Wattson\l"
-	.string "“The cheerfully electrifying man!”$"
+	.string "Knokke Pokémon Gym\n"
+	.string "Leidr: Wattson\l"
+	.string "“Sloat de vonk ovr bij u?”$"
 
 MauvilleCity_Text_BikeShopSign:
-	.string "“Ride in gravel and shake up your\n"
-	.string "soul!”\l"
-	.string "Rydel's Cycles$"
+	.string "“Ik moak vélos alsof ze\n"
+	.string "voor mezelf zijn!”\l"
+	.string "Dovie vélo's$"
 
 MauvilleCity_Text_GameCornerSign:
-	.string "“The play spot for all!”\n"
-	.string "Mauville Game Corner$"
+	.string "“Rien ne va plus!”\n"
+	.string "Casino Knokke$"
 
 MauvilleCity_Text_ExplainTV:
-	.string "Hi, do you check out TV at all?\p"
-	.string "They've added a bunch of cool new\n"
-	.string "shows recently.\p"
-	.string "TV is so cool. I've seen my friends on\n"
-	.string "TV just out of the blue.\p"
-	.string "And, sometimes, they even put you on TV\n"
-	.string "without telling you.\p"
-	.string "I wish I would be on TV sometime.\p"
-	.string "That's why I think you should check\n"
-	.string "out TVs whenever you can.$"
+	.string "Ze zin bie oes den TV kom'n installeren.\p"
+	.string "Nen nieuwen "die-hie-korder".\n"
+	.string "En ton nog twji bakskes.\p"
+	.string "Dus gebt jin bakske vo den TV,\n"
+	.string "en ton nog jin vo den digicordr.\p"
+	.string "En ton moeje nog deur ol die\n"
+	.string "vurte menu's tsjolln.\p"
+	.string "Woar e den tid,.\p"
+	.string "jin bakske, aan en ut, TV marcheer direc'!\n"
+	.string "'k Peize dak wok ne koablknippr word...$"
 
 MauvilleCity_Text_BeenCheckingOutTV:
-	.string "Hi, have you been checking out TVs?$"
+	.string "Kiektje gie sommigste kjern na TVs?$"
