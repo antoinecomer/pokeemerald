@@ -571,7 +571,7 @@ MauvilleCity_Text_UncleNoNeedToBeDown:
 
 MauvilleCity_Text_UncleVisitUsSometime:
 	.string "Nonkel: {PLAYER}{KUN}, ting mie\n"
-	.string "stiefvjille nor u ipkiekt.\l"
+	.string "dat ie stiefvjille nor u ipkiekt.\l"
 	.string "Wit daje gie altid welgekom'n zit\l"
 	.string "bie oes.\p"
 	.string "Aje ier geweune de boane volgt,\n"
@@ -606,12 +606,13 @@ MauvilleCity_Text_ScottYouDidntHoldBack:
 	.string "Loopt je beginnersgeluk\n"
 	.string "niet stilaan uit?\p"
 	.string "Maar goed, toegegeven!\p"
-	.string "Jij en Wally met zijn oorlellen\l"
-	.string "die kleven aan zijn hoofd,\n"
+	.string "Jij en Wally met zijn oorlellen\n"
+	.string "die kleven aan zijn hoofd,\l"
 	.string "tonen wel degelijk talent!\p"
 	.string "Ik weet op wie ik mijn geld\n"
-	.string "moet inzetten. Natuurlijk,\l"
-	.string "wat zal je doen als je een\n"
+	.string "moet inzetten.\p"
+	.string "Natuurlijk,\n"
+	.string "wat zal je doen als je een\l"
 	.string "capabele Temmer tegenkomt?$"
 
 MauvilleCity_Text_WattsonNeedFavorTakeKey:
@@ -662,7 +663,8 @@ MauvilleCity_Text_NurseHurtMonBackToHealth:
 	.string "De meschn, allez, die Temmers,\n"
 	.string "ze loatn under mons battrn vo geld…\p"
 	.string "Ma ze roakn ton gewond, é.\n"
-	.string "Aje zie gauwe noar een center bringt,\l"
+	.string "Zie mo daje ze ton gauwe noar\l"
+	.string "een Pokécenter bringt, of anders\l"
 	.string "zieje een dik stukske krapul.$"
 
 MauvilleCity_Text_AllSortsOfPeopleComeThrough:
@@ -705,7 +707,7 @@ MauvilleCity_Text_GameCornerSign:
 
 MauvilleCity_Text_ExplainTV:
 	.string "Ze zin bie oes den TV kom'n installeren.\p"
-	.string "Nen nieuwen "die-hie-korder".\n"
+	.string "Nen nieuwen 'die-hie-korder'.\n"
 	.string "En ton nog twji bakskes.\p"
 	.string "Dus gebt jin bakske vo den TV,\n"
 	.string "en ton nog jin vo den digicordr.\p"
