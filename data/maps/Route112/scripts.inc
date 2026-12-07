@@ -112,12 +112,12 @@ Route112_EventScript_Shayla::
 	end
 
 Route112_Text_LeaderGoingToAwakenThing:
-	.string "Hey, man, is our leader really going\n"
-	.string "to awaken that thing?$"
+	.string "Ey, witje gie zeker da ze da ding\n"
+	.string "will'n reanimeern?$"
 
 Route112_Text_YeahWeNeedMeteorite:
-	.string "Sounds like it, yeah. But I heard\n"
-	.string "we need a Meteorite to do it.$"
+	.string "Yep, ma we zin nog ip zoek na\n"
+	.string "de Meteoriet.$"
 
 Route112_Text_OhThatsWhyCrewWentToFallarbor:
 	.string "Oh, I get it now. That's why the rest\n"

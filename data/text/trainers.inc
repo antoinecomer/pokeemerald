@@ -286,69 +286,63 @@ Route104_Text_MiaNotEnoughMons:
 	.string "Mutn.$"
 
 Route104_Text_IvanIntro:
-	.string "Why keep it a secret?\n"
-	.string "I'm the Water Pokémon expert!\p"
+	.string "Eihelik é. Waaroem nie?\n"
+	.string "'k Zin 'k ik wel DÉ woatr Pokemon expert!\p"
 	.string "Huh?\n"
-	.string "You don't know me?$"
+	.string "Ge kent mie niet?$"
 
 Route104_Text_IvanDefeat:
-	.string "I thought I wasn't too bad, if I may\n"
-	.string "say so, but I guess not… Bleah…$"
+	.string "Miskien zieje gie den expert,\n"
+	.string "en ikke de nietsnut… Bah…$"
 
 Route104_Text_IvanPostBattle:
-	.string "I got too into fishing.\n"
-	.string "I forgot I had to raise my Pokémon…$"
+	.string "Vissn is zo bjistig.\n"
+	.string "'k Woarn vergeten min Pokémon deftig\l"
+	.string "te temmn…$"
 
 Route104_Text_BillyIntro:
-	.string "Leaving footprints in the sand is\n"
-	.string "so fun!$"
+	.string "Woehoew check min voetspwôrn\n"
+	.string "in 't zand!$"
 
 Route104_Text_BillyDefeat:
-	.string "Waah! I got sand in my runners!\n"
-	.string "They're all gritty!$"
+	.string "Waah! 'k Èn zand in me skoenen!\n"
+	.string "FAHHHHHHHHHHHHHH!$"
 
 Route104_Text_BillyPostBattle:
-	.string "I want to leave my footprints in\n"
-	.string "the sand everywhere, but they\l"
-	.string "disappear quickly…$"
+	.string "'k Willn me voetspwôrn naloatn\n"
+	.string "ma ze verdwijn'n alsan zo snel…$"
 
 Route104_Text_HaleyIntro:
-	.string "Should I…\n"
-	.string "Or shouldn't I?\p"
-	.string "Okay, sure, I will battle!$"
+	.string "Zo'k?…\n"
+	.string "Durf ik?\p"
+	.string "Allez dan Batteringe!$"
 
 Route104_Text_HaleyDefeat:
-	.string "I shouldn't have battled…$"
+	.string "'k A' nie moetn battern…$"
 
 Route104_Text_HaleyPostBattle:
-	.string "If you're faced with a decision and\n"
-	.string "you let someone else choose for you,\l"
-	.string "you will regret it, however things\l"
-	.string "turn out.$"
+	.string "Aje een keuze moe moakn,\n"
+	.string "en ge loat een ander beslissn,\l"
+	.string "ge goat spijt 'ebbn,\l"
+	.string "gelik wadatter gekozen es.$"
 
 Route104_Text_HaleyRegister1:
-	.string "You're strong, but should I register\n"
-	.string "you in my Pokénav?\l"
-	.string "Maybe I shouldn't…\p"
-	.string "Okay, sure, I will register you!$"
+	.string "Eje min nummer al?$"
 
 Route104_Text_HaleyRegister2:
-	.string "You're strong, but should I register\n"
-	.string "you in my Pokénav?\l"
-	.string "Maybe I shouldn't…\p"
-	.string "Okay, sure, I will register you!$"
+	.string "Eje min nummer al?$"
 
 Route104_Text_HaleyRematchIntro:
-	.string "Come on, battle with me!$"
+	.string "Komaan, batter me mij!$"
 
 Route104_Text_HaleyRematchDefeat:
 	.string "Ohh…\n"
-	.string "I thought I could win…$"
+	.string "'k A gepeist dak ging winn'n…$"
 
 Route104_Text_HaleyPostRematch:
-	.string "I made the decision to battle, so\n"
-	.string "I can accept this loss with grace.\p"
-	.string "I am still upset about losing!$"
+	.string "'t Woarn min eigen keuze van te battern.\n"
+	.string "Dusja. Mo 'k zin nog alsan pissed\p"
+	.string "dak op me mulle è gekregen!$"
 
 Route104_Text_WinstonIntro:
 	.string "Oh, sure, I'll accept your challenge.\n"
