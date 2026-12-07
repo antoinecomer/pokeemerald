@@ -718,4 +718,6 @@ MauvilleCity_Text_ExplainTV:
 	.string "'k Peize dak wok ne koablknippr word...$"
 
 MauvilleCity_Text_BeenCheckingOutTV:
-	.string "Kiektje gie sommigste kjern na TVs?$"
+	.string "Kiektje gie sommigste kjern na TVs?\p"
+	.string "Als min kind e vtm-kiekr wordt,\p"
+	.string "Ik onterf ze. BUTN!$"
