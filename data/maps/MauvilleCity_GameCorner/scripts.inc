@@ -1067,40 +1067,33 @@ MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed:
 	.string "Ellendige economistn.$"
 
 MauvilleCity_GameCorner_Text_DifficultToStopOn7:
-	.string "It's very difficult to make it stop\n"
-	.string "right on “7.”\p"
-	.string "If it stops on “7” during the Reel Time\n"
-	.string "bonus game, you'll receive extra Coins.$"
+	.string "Ne mensch es alsan ip zoek na\n"
+	.string "de volgende 'haai'.\p"
+	.string "Huh? Blub?\n"
+	.string "Nint, nint, lustert...$"
 
 MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
-	.string "Here's some information for you\n"
-	.string "about the Slots.\p"
-	.string "The more lightning bolts you stock,\n"
-	.string "the more Reel Time chances you get.\p"
-	.string "In a game with the maximum five\n"
-	.string "Reel Time chances…\p"
-	.string "It is possible to receive four regular\n"
-	.string "bonuses, then a big bonus.\p"
-	.string "That would total 660 Coins, but it's\n"
-	.string "very difficult to get.$"
+	.string "Kundje wiezn?\n"
+	.string "Mor alleu!\p"
+	.string "Wiezn es et beste koartspel dat er is.\n"
+	.string "'t Is e bitje lik manilln.\p"
+	.string "Allez 't is te zehhn,\n"
+	.string "moest Manilln e goe spel zin…$"
 
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
-	.string "You can't play if you don't have\n"
-	.string "a Coin Case.$"
+	.string "Aje gin buidl vo je muntjes èt,\n"
+	.string "ton kundje gie nie speeln.$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoneyFor50:
-	.string "Um… You don't appear to have\n"
-	.string "enough money to buy Coins…\p"
-	.string "Please come back when you have\n"
-	.string "at least ¥1000!$"
+	.string "Um… peisdje da we geirn schooiers\n"
+	.string "zien in de casino…?\p"
+	.string "ZOT!\n"
+	.string "Aje gin ¥1000 flappn èt, BUTN!$"
 
 MauvilleCity_GameCorner_Text_NoRoomFor50Coins:
-	.string "Oh! Your Coin Case is too full to buy\n"
-	.string "any more Coins!\p"
-	.string "Enjoy the Mauville Game Corner or\n"
-	.string "exchange your Coins for prizes before\l"
-	.string "coming back!$"
+	.string "Oh! Je geldbuidl zit vul!\p"
+	.string "Kwôpt iet!$"
 
 MauvilleCity_GameCorner_Text_ThanksBuyCoins:
-	.string "Thank you for buying some Coins!\n"
-	.string "Good luck on your adventure!$"
+	.string "Aaaa ge zit stifbedankt!\n"
+	.string "'t Beste ééééééééé!$"

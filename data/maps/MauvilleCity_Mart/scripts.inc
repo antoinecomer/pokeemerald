@@ -42,16 +42,14 @@ MauvilleCity_Mart_EventScript_Man::
 	end
 
 MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
-	.string "There are items that temporarily\n"
-	.string "elevate the stats of Pokémon.\p"
-	.string "The ones I know you use in battle\n"
-	.string "are X Attack and X Defend…\p"
-	.string "I do believe that there are others\n"
-	.string "like them.$"
+	.string "Der zin items die uw Pokémons tijdelik\n"
+	.string "n'en boost kunn'n geevn.\p"
+	.string "Witje wadak da noem?\n"
+	.string "DRUGS…$"
 
 MauvilleCity_Mart_Text_DecisionsDetermineBattle:
-	.string "Use a certain move, or use an item\n"
-	.string "instead…\p"
-	.string "The Trainer's decisions determine how\n"
-	.string "battles turn out, I think.$"
+	.string "De band tussn ne Pokemon en\n"
+	.string "de Temmer…\p"
+	.string "Zzzzzz…\n"
+	.string "… … … … … …$"
 

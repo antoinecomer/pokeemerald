@@ -36,21 +36,24 @@ MauvilleCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
-	.string "That man over there, he says weird\n"
-	.string "things!\p"
-	.string "He's funny in a weird way.\n"
-	.string "I doubt I'll forget about him!$"
+	.string "Ejem doar gezien?\n"
+	.string "Diene roarn!\p"
+	.string "Da komt na Knokke, en wudder\n"
+	.string "moetn da mo normoal vindn!\p"
+	.string "Sowieso van Mjinde!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
-	.string "When I accessed the Record Corner,\n"
-	.string "the data for what's hot in Dewford\l"
-	.string "got updated.\p"
-	.string "Now that bit of data is the same\n"
-	.string "as my friend's!$"
+	.string "Boven eje den DataHoek,\n"
+	.string "zoda jen data vo wa da hip es in\l"
+	.string "De Panne overal heliek stoat.\p"
+	.string "Nu is die data etzelfste gelik bie\n"
+	.string "minne moat!\p"
+	.string "Waveurn da da dient?\n"
+	.string "Zeg witi, nog zo van die\l"
+	.string "onnoezele utsproakn daje wilt doen\l"
+	.string "in een Pokémon romhack?$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
-	.string "A Record Corner opened upstairs in\n"
-	.string "the Pokémon Center.\p"
-	.string "I don't know what it's about, but it\n"
-	.string "sounds fun. I'll go check it out!$"
+	.string "Den DataHoek is ip 't eerste!\n"
+	.string "Check et!$"
 
